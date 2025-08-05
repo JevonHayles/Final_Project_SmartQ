@@ -1,0 +1,10 @@
+ortools
+PyMySQL
+flask
+flask_restful
+SQLAlchemy
+Flask-Migrate
+Flask-Cors
+python-dotenv
+flask-jwt-extended
+psycopg2-binary

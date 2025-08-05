@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.dark .bg-white {
+  @apply bg-gray-800;
+}
+
+.dark .bg-gray-50 {
+  @apply bg-gray-900;
+}
+
+.dark .bg-gray-100 {
+  @apply bg-gray-800;
+}
+
+.dark .text-gray-900 {
+  @apply text-gray-100;
+}
+
+.dark .text-gray-800 {
+  @apply text-gray-200;
+}
+
+.dark .text-gray-700 {
+  @apply text-gray-300;
+}
+
+.dark .text-gray-600 {
+  @apply text-gray-400;
+}
+
+.dark .text-gray-500 {
+  @apply text-gray-400;
+}
+
+.dark .border-gray-200 {
+  @apply border-gray-700;
+}
+
+.dark .border-gray-300 {
+  @apply border-gray-600;
+}
+
+.dark .shadow-md {
+  @apply shadow-gray-900/20;
+}
+
+.dark .shadow-lg {
+  @apply shadow-gray-900/30;
+}
+
+.dark .shadow-xl {
+  @apply shadow-gray-900/40;
+}
+
+/* Form elements in dark mode */
+.dark input,
+.dark select,
+.dark textarea {
+  @apply bg-gray-700 border-gray-600 text-gray-100;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  @apply border-blue-500 ring-blue-500;
+}
+
+.dark input::placeholder {
+  @apply text-gray-400;
+}
+
+/* Button adjustments for dark mode */
+.dark .bg-blue-50 {
+  @apply bg-blue-900/20;
+}
+
+.dark .bg-green-50 {
+  @apply bg-green-900/20;
+}
+
+.dark .bg-yellow-50 {
+  @apply bg-yellow-900/20;
+}
+
+.dark .bg-red-50 {
+  @apply bg-red-900/20;
+}
+
+.dark .bg-purple-50 {
+  @apply bg-purple-900/20;
+}
+
+.dark .bg-orange-50 {
+  @apply bg-orange-900/20;
+}
+
+/* Hover states for dark mode */
+.dark .hover\:bg-gray-50:hover {
+  @apply bg-gray-700;
+}
+
+.dark .hover\:bg-gray-100:hover {
+  @apply bg-gray-700;
+}
+
+.dark .hover\:bg-blue-100:hover {
+  @apply bg-blue-900/30;
+}
+
+.dark .hover\:bg-green-100:hover {
+  @apply bg-green-900/30;
+}
+
+.dark .hover\:bg-red-100:hover {
+  @apply bg-red-900/30;
+}
+
+.dark .hover\:bg-purple-100:hover {
+  @apply bg-purple-900/30;
+}
